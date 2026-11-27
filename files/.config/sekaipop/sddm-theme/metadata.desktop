@@ -1,0 +1,11 @@
+[SddmGreeterTheme]
+Name=SekaiPop Aqua
+Description=Pop light-blue sign-in screen matching the SekaiPop "center" lockscreen
+Author=frost6580
+Type=sddm-theme
+Version=1.0
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=sekaipop
+Theme-API=2.0
+QtVersion=6

@@ -1,0 +1,8 @@
+{
+  "id": "sysmon",
+  "name": "System Monitor",
+  "version": "1.0.0",
+  "api": 1,
+  "description": "CPU, memory, swap, temperature and disk at a glance.",
+  "icon": "memory"
+}

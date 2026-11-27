@@ -1,0 +1,21 @@
+# 保存・復元する場所（$HOME からの相対パス）。行を足せば対象が増える。
+.config/sekaipop
+.config/hypr
+.config/kitty
+.config/cava
+.config/fastfetch
+.config/gtk-3.0
+.config/gtk-4.0
+.config/qt5ct
+.config/qt6ct
+.config/kdeglobals
+.config/quickshell
+.config/easyeffects
+.config/fcitx5
+.config/autostart
+.local/state/sekaipop
+.local/share/sekaipop
+.local/share/color-schemes
+.local/share/icons/Firefly
+.local/share/icons/default
+Pictures/Wallpapers

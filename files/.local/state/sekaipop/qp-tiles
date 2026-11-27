@@ -1,0 +1,10 @@
+#v2
+@columns	2
+network	big
+microphone	big
+speaker	big
+keepAwake	big
+notifications	big
+nightLight	big
+gameMode	big
+powerProfile	big

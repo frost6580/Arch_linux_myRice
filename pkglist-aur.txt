@@ -1,0 +1,5 @@
+claude-code
+spotify
+visual-studio-code-bin
+yay-bin
+yay-bin-debug

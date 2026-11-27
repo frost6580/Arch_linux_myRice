@@ -1,0 +1,60 @@
+/* sekaipop: written by scripts/theming/system-theme.sh through matugen. Do not edit,
+   it is rewritten whenever the shell theme or wallpaper changes.
+   Imported from ~/.config/gtk-3.0/gtk.css and ~/.config/gtk-4.0/gtk.css. */
+
+/* libadwaita / adw-gtk3 named colours */
+@define-color accent_color #81d4dc;
+@define-color accent_bg_color #81d4dc;
+@define-color accent_fg_color #00363b;
+
+@define-color destructive_color #ffb4ab;
+@define-color destructive_bg_color #ffb4ab;
+@define-color destructive_fg_color #690005;
+@define-color error_color #ffb4ab;
+@define-color error_bg_color #ffb4ab;
+@define-color error_fg_color #690005;
+
+@define-color window_bg_color #0e1415;
+@define-color window_fg_color #dee4e4;
+@define-color view_bg_color #090f10;
+@define-color view_fg_color #dee4e4;
+
+@define-color headerbar_bg_color #1a2121;
+@define-color headerbar_fg_color #dee4e4;
+@define-color headerbar_border_color #3f4849;
+@define-color headerbar_backdrop_color #0e1415;
+
+@define-color sidebar_bg_color #161d1d;
+@define-color sidebar_fg_color #dee4e4;
+@define-color sidebar_backdrop_color #0e1415;
+
+@define-color card_bg_color #252b2c;
+@define-color card_fg_color #dee4e4;
+@define-color dialog_bg_color #252b2c;
+@define-color dialog_fg_color #dee4e4;
+@define-color popover_bg_color #252b2c;
+@define-color popover_fg_color #dee4e4;
+@define-color thumbnail_bg_color #252b2c;
+@define-color thumbnail_fg_color #dee4e4;
+@define-color overview_bg_color #0e1415;
+@define-color overview_fg_color #dee4e4;
+
+/* plain GTK3 themes (stock Adwaita etc.) read these older names */
+@define-color theme_bg_color #0e1415;
+@define-color theme_fg_color #dee4e4;
+@define-color theme_base_color #090f10;
+@define-color theme_text_color #dee4e4;
+@define-color theme_selected_bg_color #81d4dc;
+@define-color theme_selected_fg_color #00363b;
+@define-color theme_unfocused_bg_color #0e1415;
+@define-color theme_unfocused_fg_color #bec8c9;
+@define-color theme_unfocused_base_color #090f10;
+@define-color theme_unfocused_text_color #dee4e4;
+@define-color theme_unfocused_selected_bg_color #324b4d;
+@define-color theme_unfocused_selected_fg_color #cce8ea;
+@define-color insensitive_bg_color #1a2121;
+@define-color insensitive_fg_color #899393;
+@define-color borders #3f4849;
+@define-color unfocused_borders #3f4849;
+@define-color link_color #81d4dc;
+@define-color visited_link_color #b7c7ea;
